@@ -219,6 +219,7 @@ STORES = {
     "PinkPantheress UK": "pinkpantheress.env",
     "BIGBANG UK": "bigbang.env",
     "Wasia Project": "wasiaproject.env",
+    "N-Dubz UK": "ndubz.env",
 }
 store_choice = st.selectbox("Store", list(STORES.keys()))
 env_file = STORES[store_choice]
@@ -320,6 +321,7 @@ if st.button("Generate SKU Sheet", type="primary"):
                 )
             else:
                 st.error("No rows generated - check the product titles above.")
+
 
 
 
